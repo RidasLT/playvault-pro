@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>PlayVault Pro — Never lose your place again</title>
+  <meta name="description" content="PlayVault Pro is a free, local-first Chrome extension that remembers where you stopped watching, keeps your viewing library and statistics on your device, and backs them up to a folder you choose.">
+  <link rel="canonical" href="https://ridaslt.github.io/playvault-pro/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PlayVault Pro — Your videos. Your progress. Your history.">
+  <meta property="og:description" content="Free, local-first resume, library, statistics and backups for desktop Chrome. No ads, no subscriptions, no account.">
+  <meta property="og:url" content="https://ridaslt.github.io/playvault-pro/">
+  <meta property="og:image" content="https://ridaslt.github.io/playvault-pro/assets/screenshots/library-hero.webp">
+  <meta name="theme-color" content="#0b0c10">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-256.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./" aria-label="PlayVault Pro home">
+        <img src="assets/img/logo-256.png" alt="" width="36" height="36">
+        <span>PlayVault</span><span class="pro">PRO</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+      </nav>
+      <span class="btn btn-store btn-small header-cta" aria-disabled="true">Coming to Chrome Web Store</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="hero-logo" src="assets/img/logo-512.webp" alt="PlayVault Pro logo" width="148" height="148">
+        <h1 id="hero-title"><span class="line">Your videos. Your progress.</span> <span class="line accent">Your history.</span></h1>
+        <p class="tagline">Never lose your place again.</p>
+        <p class="lead">PlayVault Pro is a free Chrome extension that remembers where you stopped watching on YouTube, keeps a private library of everything you have watched, and stores it all on your own device.</p>
+        <div class="cta-row">
+          <span class="btn btn-store" aria-disabled="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span><strong>Coming to Chrome Web Store</strong></span>
+          </span>
+          <a class="btn btn-ghost" href="#features">Explore features</a>
+        </div>
+        <ul class="pills" aria-label="Highlights">
+          <li>Free — every feature</li>
+          <li>No ads</li>
+          <li>No subscriptions</li>
+          <li>No account</li>
+          <li>Data stays on your device</li>
+        </ul>
+        <div class="hero-shot">
+          <div class="frame">
+            <div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="assets/screenshots/library-hero.webp" width="1440" height="900" alt="PlayVault Pro watch library in the dark Graphite theme, showing the logo, the tagline and watch-time totals.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="alt" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2 id="features-title">Everything you need to pick up where you left off</h2>
+          <p>PlayVault Pro works quietly on <code>www.youtube.com</code> in desktop Chrome. These are the features in the current version, 0.2.11.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6l7-3z"/><path d="M10 9.5v5l4-2.5-4-2.5z"/></svg></div>
+            <h3>Smart Resume Protection</h3>
+            <p>Your saved checkpoint is kept when a video starts earlier than where you stopped — it only advances once you genuinely watch past it. Choose “ask to resume” or automatic resume, with a configurable rewind of 0 to 30 seconds.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><circle cx="14" cy="12" r="2.5"/><path d="M3 6h8M3 18h12"/></svg></div>
+            <h3>Playback progress</h3>
+            <p>Progress is saved every five seconds and when you pause, seek or navigate away. A video is marked completed at 95% of its length, and you can override completed or unfinished manually.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v5"/></svg></div>
+            <h3>Personal video library</h3>
+            <p>Browse Unfinished, Completed or All videos. Search titles and channels, filter by channel, type, date range and minimum watch time, and sort the results. Large libraries are paginated.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/></svg></div>
+            <h3>Three library layouts</h3>
+            <p>Switch between standard cards, compact cards and a detailed list that shows remaining time and the date you last watched. Your choice is remembered.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+            <h3>Viewing statistics</h3>
+            <p>See actual elapsed watch time for today, this week, month, year and all time, plus completion counts, estimated unfinished time and most-watched channels. Daily, weekly and monthly charts support custom date ranges.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7z"/><path d="M12 10v6M9.5 13.5L12 16l2.5-2.5"/></svg></div>
+            <h3>Manual ZIP and JSON backups</h3>
+            <p>Back up your library to a folder you choose. ZIP is the default and uses lossless compression — a typical 50-video backup shrinks from about 66 KB to about 2 KB. Plain JSON is available too.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></div>
+            <h3>ZIP and JSON import and recovery</h3>
+            <p>Import and merge <code>.zip</code> or <code>.json</code> backups. Every file is validated before anything is merged, and the same playback is never counted twice. “Recover readable data” and an emergency export to your Downloads folder help when something goes wrong.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v3l2 1"/></svg></div>
+            <h3>Optional scheduled ZIP backups <span class="tag">Optional</span></h3>
+            <p>Turn on daily, weekly or monthly ZIP backups to your chosen folder and keep the 3, 7, 14 or 30 most recent. Chrome asks for the optional <code>alarms</code> permission only when you enable them.</p>
+            <span class="note">Scheduled backups run only while Chrome is open; a missed run starts once when Chrome is next available. Chrome may ask you to re-approve folder access after a restart. The scheduling logic is covered by automated tests; long-term runs on your own computer are not something we can verify for you, so check the backup list in Settings occasionally.</span>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></div>
+            <h3>Dark, light and system themes</h3>
+            <p>The Deep Graphite dark theme is the default. Switch to light, or follow your operating system. Keyboard focus is always visible and reduced-motion preferences are respected.</p>
+          </article>
+          <article class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></div>
+            <h3>Four interface languages</h3>
+            <p>English, Lithuanian, Russian and Polish. English is the default; your choice applies to the library, the toolbar popup and the resume prompt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="free-title">
+      <div class="wrap">
+        <div class="free">
+          <div>
+            <span class="eyebrow">Free</span>
+            <h2 id="free-title">Free. No ads. No subscriptions.</h2>
+            <p>Every feature is included for everyone. There is nothing to unlock, no trial and no account to create. If PlayVault Pro is useful to you, you can support its development voluntarily — it changes nothing in the extension.</p>
+          </div>
+          <ul class="checks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>No advertisements in the extension or on this website</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>No subscriptions, payments or premium tiers</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>No telemetry, analytics or cloud servers</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Only one required permission: <code>storage</code></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="alt" aria-labelledby="shots-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Screenshots</span>
+          <h2 id="shots-title">See PlayVault Pro in action</h2>
+          <p>Captured from version 0.2.11 in English. Select an image to open it at full size.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot wide">
+            <a href="assets/screenshots/library-standard.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/library-standard.webp" width="1440" height="900" loading="lazy" alt="Watch library in standard card layout with watch-time totals, Unfinished, Completed and All tabs, search and filters, and video cards with progress bars and Resume buttons.">
+              </div>
+            </a>
+            <figcaption><strong>Watch library — standard cards</strong>Progress, remaining time and one-click Resume for every video.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/screenshots/library-compact.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/library-compact.webp" width="1440" height="900" loading="lazy" alt="Watch library in compact card layout showing five video cards per row.">
+              </div>
+            </a>
+            <figcaption><strong>Compact cards</strong>More videos on screen at once.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/screenshots/library-light.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/library-light.webp" width="1440" height="900" loading="lazy" alt="Watch library in the light theme.">
+              </div>
+            </a>
+            <figcaption><strong>Light theme</strong>Dark, light or follow your system.</figcaption>
+          </figure>
+          <figure class="shot wide tall">
+            <a href="assets/screenshots/statistics.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/statistics.webp" width="1440" height="1550" loading="lazy" alt="Statistics page with today, week, month, year and all-time totals, videos saved, completed count, estimated unfinished time, a daily watch-time chart and most-watched channels.">
+              </div>
+            </a>
+            <figcaption><strong>Viewing statistics</strong>Actual elapsed watch time, charts by day, week or month, and your most-watched channels.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/screenshots/backups.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/backups.webp" width="1099" height="684" loading="lazy" alt="Automatic local backups panel with frequency and retention selectors, the Change or Choose backup folder button, the Back up now button, the ZIP or JSON format selector and the managed backups list.">
+              </div>
+            </a>
+            <figcaption><strong>Backups</strong>Choose a folder, pick ZIP or JSON, and optionally schedule ZIP backups.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/screenshots/recovery.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/recovery.webp" width="1099" height="376" loading="lazy" alt="Data Recovery panel with Import and merge, Recover readable data, Emergency export and Clear all extension data buttons.">
+              </div>
+            </a>
+            <figcaption><strong>Import and recovery</strong>Merge ZIP or JSON backups, recover readable data, or export in an emergency.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/screenshots/settings.webp">
+              <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+                <img src="assets/screenshots/settings.webp" width="1099" height="1006" loading="lazy" alt="Playback and appearance settings: language, save viewing history, Smart Resume Protection, Shorts, live streams, incognito playback, resume mode, resume rewind, theme and library layout.">
+              </div>
+            </a>
+            <figcaption><strong>Settings</strong>Resume mode, rewind, Smart Resume Protection, theme, layout and language.</figcaption>
+          </figure>
+          <div class="shot popup-pair">
+            <figure class="shot-inner">
+              <a href="assets/screenshots/popup.webp">
+                <div class="frame"><img src="assets/screenshots/popup.webp" width="420" height="600" loading="lazy" alt="Compact toolbar popup listing recent unfinished videos with progress and Resume buttons."></div>
+              </a>
+              <figcaption><strong>Toolbar popup</strong>Your latest unfinished videos, one click away.</figcaption>
+            </figure>
+            <figure class="shot-inner">
+              <div class="frame"><img src="assets/screenshots/resume-prompt.webp" width="400" height="150" loading="lazy" alt="Resume prompt asking Resume from 0:55 with Resume, Start from beginning and Dismiss buttons."></div>
+              <figcaption><strong>Resume prompt</strong>Shown on the video page when a saved position is found.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <p class="capture-note">Screenshots were taken in an isolated test browser profile using synthetic demonstration data — they contain no real viewing history. Video thumbnails were intentionally blocked during capture, so cards show the built-in placeholder; in normal use, thumbnails load from YouTube.</p>
+      </div>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Privacy</span>
+          <h2 id="privacy-title">Your history stays yours</h2>
+          <p>PlayVault Pro was designed to keep your viewing data on your device. Here is the short version.</p>
+        </div>
+        <div class="privacy-grid">
+          <div class="card"><h3>Stored locally</h3><p>History, progress and statistics live in Chrome’s storage on this device. Nothing is uploaded to the developer.</p></div>
+          <div class="card"><h3>No tracking</h3><p>No analytics, telemetry, advertising or account. The extension loads no remote code.</p></div>
+          <div class="card"><h3>Minimal permissions</h3><p>Only <code>storage</code> is required. <code>alarms</code> is requested only if you turn on scheduled backups.</p></div>
+          <div class="card"><h3>You are in control</h3><p>Delete single videos or all data at any time. Backups are ordinary files in a folder you choose.</p></div>
+        </div>
+        <a class="btn btn-ghost" href="privacy.html">Read the full Privacy Policy</a>
+      </div>
+    </section>
+
+    <section id="faq" class="alt" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Is PlayVault Pro really free?</summary>
+            <div class="answer"><p>Yes. Every feature is free for everyone, with no advertisements, subscriptions, trials or paid tiers. Donations through Ko-fi are entirely optional and do not unlock anything.</p></div>
+          </details>
+          <details>
+            <summary>Where is my viewing history stored?</summary>
+            <div class="answer"><p>Locally in Chrome on your computer, in the extension’s own storage. It is not sent to the developer or any cloud service, and it is not synchronised between devices. See the <a href="privacy.html">Privacy Policy</a> for details.</p></div>
+          </details>
+          <details>
+            <summary>Will it import my existing YouTube watch history?</summary>
+            <div class="answer"><p>No. PlayVault Pro starts recording when it is installed and tracking is enabled. It does not read or import your Google or YouTube account history.</p></div>
+          </details>
+          <details>
+            <summary>Which browsers and sites are supported?</summary>
+            <div class="answer"><p>Desktop Google Chrome version 120 or later, on <code>www.youtube.com</code>. Mobile browsers, embedded players on other websites and other YouTube domains are not supported. Shorts and live streams are supported but switched off by default.</p></div>
+          </details>
+          <details>
+            <summary>How do I move my library to another computer?</summary>
+            <div class="answer"><p>Create a ZIP or JSON backup in Settings, copy the file to the other computer, then use <strong>Import &amp; merge</strong> there. Imports are validated and merged without creating duplicates.</p></div>
+          </details>
+          <details>
+            <summary>Are backup files encrypted?</summary>
+            <div class="answer"><p>No. ZIP backups are compressed, not encrypted — anyone who can open the file can read your viewing history. Store backups somewhere only you can access.</p></div>
+          </details>
+          <details>
+            <summary>How reliable are scheduled backups?</summary>
+            <div class="answer"><p>Scheduled backups are optional. They run while Chrome is open; if Chrome was closed or your computer was asleep, one overdue backup runs when Chrome is next available. Chrome may ask you to re-approve access to your backup folder after a restart, and the status line in Settings shows when that is needed. The scheduling and rotation logic is verified by automated tests, but real-world behaviour over days and weeks depends on your browser and system, so please check the managed backup list from time to time.</p></div>
+          </details>
+          <details>
+            <summary>What happens in incognito windows?</summary>
+            <div class="answer"><p>Nothing is recorded in incognito by default. If you turn on incognito playback in Settings <em>and</em> allow the extension in incognito in Chrome, private videos are kept in a separate private library on this device until you delete them. They are excluded from standard and scheduled backups.</p></div>
+          </details>
+          <details>
+            <summary>How do I delete my data?</summary>
+            <div class="answer"><p>Delete individual videos from the library, delete a selection, or use <strong>Clear all extension data</strong> in Settings. Uninstalling the extension also removes its stored data from Chrome. Backup files you created stay in your folder until you delete them.</p></div>
+          </details>
+          <details>
+            <summary>Is PlayVault Pro affiliated with YouTube or Google?</summary>
+            <div class="answer"><p>No. PlayVault Pro is an independent project. It is not affiliated with, endorsed by or sponsored by YouTube or Google.</p></div>
+          </details>
+          <details>
+            <summary>When will it be available in the Chrome Web Store?</summary>
+            <div class="answer"><p>PlayVault Pro has not been published in the Chrome Web Store yet. The installation button on this page will link to the official listing once it exists.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Support &amp; contact</span>
+          <h2 id="support-title">Help keep PlayVault Pro independent</h2>
+          <p>PlayVault Pro is built and maintained by an independent developer.</p>
+        </div>
+        <div class="support">
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 9h1.5a2.5 2.5 0 0 1 0 5H17M8 3v2M12 3v2"/></svg></div>
+            <h3>Buy me a coffee</h3>
+            <p>Donations are voluntary and help fund development time, testing and future improvements. They do not unlock features or start a subscription. Payments are handled entirely on Ko-fi’s website.</p>
+            <a class="btn btn-primary" href="https://ko-fi.com/playvaultpro" rel="noopener noreferrer external" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.1 4.6 2.6.9-1.5 2.5-2.6 4.6-2.6 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>
+              Buy me a coffee on Ko-fi<span class="visually-hidden"> (opens ko-fi.com in a new tab)</span>
+            </a>
+          </div>
+          <div class="card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></div>
+            <h3>Contact</h3>
+            <p>Questions, feedback, privacy requests or bug reports are welcome by email. Please do not send backup files or other personal data unless asked.</p>
+            <a class="btn btn-ghost" href="mailto:rbusila@gmail.com?subject=PlayVault%20Pro">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
+              rbusila@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <a class="brand" href="./"><img src="assets/img/logo-256.png" alt="" width="36" height="36"><span>PlayVault</span><span class="pro">PRO</span></a>
+          <p class="disclaimer">© 2026 PlayVault Pro. An independent project. Not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube and Chrome are trademarks of Google LLC.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#screenshots">Screenshots</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#support">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

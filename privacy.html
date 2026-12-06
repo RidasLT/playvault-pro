@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Privacy Policy — PlayVault Pro</title>
+  <meta name="description" content="How the PlayVault Pro Chrome extension and this website handle your data. Viewing history stays on your device; nothing is sent to the developer.">
+  <link rel="canonical" href="https://ridaslt.github.io/playvault-pro/privacy.html">
+  <meta name="theme-color" content="#0b0c10">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-256.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="./" aria-label="PlayVault Pro home">
+        <img src="assets/img/logo-256.png" alt="" width="36" height="36">
+        <span>PlayVault</span><span class="pro">PRO</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="./#features">Features</a></li>
+          <li><a href="./#screenshots">Screenshots</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+          <li><a href="./#faq">FAQ</a></li>
+          <li><a href="./#support">Support</a></li>
+        </ul>
+      </nav>
+      <span class="btn btn-store btn-small header-cta" aria-disabled="true">Coming to Chrome Web Store</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap legal-hero">
+      <span class="eyebrow">Legal</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Applies to the PlayVault Pro Chrome extension, version 0.2.11, and to this website.<br>Last updated: 6 December 2026</p>
+    </div>
+
+    <div class="wrap legal">
+      <nav class="toc" aria-label="Contents">
+        <h2>Contents</h2>
+        <ol>
+          <li><a href="#summary">Summary</a></li>
+          <li><a href="#who">Who we are</a></li>
+          <li><a href="#data">Data the extension processes</a></li>
+          <li><a href="#storage">Where data is stored</a></li>
+          <li><a href="#purposes">Why data is processed</a></li>
+          <li><a href="#sharing">Sharing and network requests</a></li>
+          <li><a href="#backups">Backups and restoration</a></li>
+          <li><a href="#incognito">Incognito history</a></li>
+          <li><a href="#permissions">Browser permissions</a></li>
+          <li><a href="#retention">Retention and deletion</a></li>
+          <li><a href="#rights">Your control and rights</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#limited-use">Chrome Web Store Limited Use</a></li>
+          <li><a href="#website">This website</a></li>
+          <li><a href="#donations">Donations and external links</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+
+      <div class="legal-body">
+        <section id="summary" aria-labelledby="summary-h">
+          <div class="summary-box">
+            <h2 id="summary-h">Summary</h2>
+            <ul>
+              <li>Your viewing history, playback progress, statistics and settings are stored <strong>only on your device</strong>, inside Chrome.</li>
+              <li>The developer <strong>does not receive, collect, sell or share</strong> any of your extension data. There are no servers, accounts, analytics or advertising.</li>
+              <li>The only required permission is <code>storage</code>. The optional <code>alarms</code> permission is requested only if you enable scheduled backups.</li>
+              <li>Backups are ordinary files in a folder you choose. ZIP backups are compressed, <strong>not encrypted</strong>.</li>
+              <li>Video thumbnails load from YouTube’s image servers, which means your browser contacts Google when the library shows a thumbnail.</li>
+              <li>You can delete individual videos or all extension data at any time.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="who" aria-labelledby="who-h">
+          <h2 id="who-h">1. Who we are</h2>
+          <p>PlayVault Pro (listed in Chrome as “YouTube PlayVault Pro”) is a free browser extension developed and maintained by an independent developer. It is not a company product and is not affiliated with, endorsed by or sponsored by YouTube or Google. In this policy, “we” and “the developer” refer to that independent developer.</p>
+          <p>This policy explains what the extension does with data on your device and how this website is hosted. Because the extension processes data only locally and never transmits it to the developer, the developer does not hold or have access to your extension data.</p>
+        </section>
+
+        <section id="data" aria-labelledby="data-h">
+          <h2 id="data-h">2. Data the extension processes</h2>
+          <p>The extension runs a content script only on pages at <code>https://www.youtube.com/</code>. When you play a video there, it reads information from that page and the video player and stores it on your device:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Category</th><th scope="col">What it includes</th></tr></thead>
+              <tbody>
+                <tr><td>Video information</td><td>Video ID, title, channel name, duration, content type (video, Short or live stream) and the playlist ID when one is present in the page address.</td></tr>
+                <tr><td>Playback progress</td><td>Saved resume checkpoint, latest playback position, completion status, your manual completed/unfinished choice, and the first and last time you watched the video.</td></tr>
+                <tr><td>Watch-time intervals</td><td>Start and end times of actual playback, used to calculate statistics. Advertising, paused, seeking and stalled time is excluded.</td></tr>
+                <tr><td>Playback session tokens</td><td>Random identifiers for open playback tabs and sequence numbers, used only to order saves correctly. They are not linked to your identity.</td></tr>
+                <tr><td>Settings and preferences</td><td>Tracking on/off, resume mode and rewind, Smart Resume Protection, Shorts, live and incognito options, theme, library layout and interface language.</td></tr>
+                <tr><td>Backup information</td><td>The name of the backup folder you selected, Chrome’s access handle for that folder, and for each backup the extension created: file name, size, SHA-256 checksum and completion time, plus the schedule and status of automatic backups.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The extension <strong>does not</strong> read or store your name, email address, Google or YouTube account details, passwords, cookies, payment information, location, comments, subscriptions, search queries or activity on other websites. It does not import your existing YouTube watch history.</p>
+        </section>
+
+        <section id="storage" aria-labelledby="storage-h">
+          <h2 id="storage-h">3. Where data is stored</h2>
+          <ul>
+            <li><strong>IndexedDB</strong> — your library, playback intervals and session tokens are kept in an IndexedDB database belonging to the extension. A separate IndexedDB database keeps Chrome’s handle for the backup folder you chose.</li>
+            <li><strong>Chrome local storage</strong> (<code>chrome.storage.local</code>) — settings, interface language, library display preferences, the status of automatic backups and the most recent error message. Access is restricted to the extension’s own trusted pages; YouTube pages cannot read it.</li>
+          </ul>
+          <p>All of this storage is on your computer, inside your Chrome profile. The extension does not use Chrome Sync storage, does not synchronise between devices and does not upload data to any server.</p>
+        </section>
+
+        <section id="purposes" aria-labelledby="purposes-h">
+          <h2 id="purposes-h">4. Why data is processed</h2>
+          <p>Data is processed solely to provide the extension’s single purpose — helping you resume videos and keep a personal record of what you have watched:</p>
+          <ul>
+            <li>offering to resume, or automatically resuming, a video at your saved position;</li>
+            <li>showing your personal video library, search and filters;</li>
+            <li>calculating your viewing statistics;</li>
+            <li>creating, verifying, rotating and restoring backups you ask for.</li>
+          </ul>
+          <p>Data is never used for advertising, profiling, analytics, creditworthiness or lending decisions, and is never sold.</p>
+        </section>
+
+        <section id="sharing" aria-labelledby="sharing-h">
+          <h2 id="sharing-h">5. Sharing and network requests</h2>
+          <p>The developer does not receive your extension data, and the extension does not transfer it to any third party. The extension contains no analytics, telemetry or advertising code and loads no remote code. The following network activity happens in your browser:</p>
+          <ul>
+            <li><strong>YouTube thumbnails.</strong> To display thumbnails in the library and popup, your browser requests images from <code>https://i.ytimg.com/vi/&lt;video ID&gt;/mqdefault.jpg</code>. These requests go to Google’s servers, which receive your IP address and the ID of the video whose thumbnail is shown. The extension sends them without a referrer. Google handles these requests under its own privacy policy.</li>
+            <li><strong>Links you open.</strong> Choosing Resume or opening a video loads <code>www.youtube.com</code> in a tab, and choosing the support button opens <code>ko-fi.com</code>. Those websites are governed by their own privacy policies.</li>
+          </ul>
+          <p>We may disclose information only if required by law — but because we do not hold your extension data, there is nothing we could disclose about your viewing history.</p>
+        </section>
+
+        <section id="backups" aria-labelledby="backups-h">
+          <h2 id="backups-h">6. Backups and restoration</h2>
+          <h3>Creating backups</h3>
+          <ul>
+            <li><strong>Manual backups</strong> are written to a folder you select with Chrome’s folder picker, in ZIP (default) or JSON format.</li>
+            <li><strong>Scheduled backups</strong> are optional and always use ZIP. They are written to the same folder, daily, weekly or monthly, after you enable them.</li>
+            <li><strong>Emergency export</strong> saves a JSON backup to your browser’s Downloads folder through a normal browser download.</li>
+          </ul>
+          <p>A backup contains your normal viewing history, watch-time intervals and settings. Private (incognito) records are included only in manual or emergency backups, and only if you tick <em>Include private records</em>. Scheduled backups never include private records.</p>
+          <h3>Compression is not encryption</h3>
+          <p>ZIP backups use lossless DEFLATE compression and contain the original JSON text unchanged. They are <strong>not encrypted</strong> or password-protected. Anyone who can access the file can read your viewing history, so keep backups in a location only you can access. If you store them in a folder synchronised by a cloud service, that service’s own terms and privacy policy apply.</p>
+          <h3>Rotation and deletion of backup files</h3>
+          <p>The extension records each backup it creates together with a SHA-256 checksum. When rotating scheduled backups, or when you delete a backup from the list, it removes only files it created and whose checksum still matches. It never deletes unrelated files, and changing the backup folder never moves or deletes files in the previous folder.</p>
+          <h3>Restoring backups</h3>
+          <p>When you import a <code>.zip</code> or <code>.json</code> file (up to 50 MB), the file is read and decompressed locally, validated, and then merged into your library. Nothing is uploaded.</p>
+        </section>
+
+        <section id="incognito" aria-labelledby="incognito-h">
+          <h2 id="incognito-h">7. Incognito history</h2>
+          <p>Incognito playback is <strong>not recorded by default</strong>. It is recorded only if you turn on <em>Include incognito playback</em> in the extension’s settings <strong>and</strong> enable <em>Allow in incognito</em> for the extension in Chrome.</p>
+          <p>When both are enabled, private videos are stored separately from your normal library on this device. Unlike Chrome’s own incognito data, these records <strong>persist after you close incognito windows</strong> until you delete them. They are shown only in the private library view, excluded from standard and scheduled backups, and importing a backup never switches incognito recording on.</p>
+        </section>
+
+        <section id="permissions" aria-labelledby="permissions-h">
+          <h2 id="permissions-h">8. Browser permissions</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Permission</th><th scope="col">Status</th><th scope="col">How it is used</th></tr></thead>
+              <tbody>
+                <tr><td><code>storage</code></td><td>Required</td><td>Saves settings, preferences and backup status in Chrome local storage.</td></tr>
+                <tr><td>Access to <code>https://www.youtube.com/*</code></td><td>Required (content script)</td><td>Detects playback, reads the video details listed in section 2, saves progress and shows the resume prompt. No other website is accessed.</td></tr>
+                <tr><td><code>alarms</code></td><td>Optional</td><td>Requested only when you enable scheduled backups, to start backups at the chosen time. You can revoke it in Chrome at any time; scheduled backups then stop.</td></tr>
+                <tr><td><code>downloads</code>, <code>offscreen</code></td><td>Optional — not requested</td><td>Declared for an earlier Downloads-folder backup mode that remains in the code. Version 0.2.11 never asks for these permissions and does not use them. If a future version uses them, this policy will be updated first.</td></tr>
+                <tr><td>Folder access</td><td>Granted by you per folder</td><td>Chrome’s folder picker grants read and write access to the backup folder you choose. Chrome may ask you to confirm this access again after a browser restart.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The extension does not request access to all websites, your browsing history, cookies, tabs or network traffic. Emergency export uses a standard browser download and needs no extra permission.</p>
+        </section>
+
+        <section id="retention" aria-labelledby="retention-h">
+          <h2 id="retention-h">9. Retention and deletion</h2>
+          <ul>
+            <li>Viewing history and statistics are kept on your device until you delete them. There is no automatic expiry.</li>
+            <li>You can delete a single video, a selection of videos, or use <strong>Clear all extension data</strong> in Settings to permanently delete all normal and private history and statistics and reset settings.</li>
+            <li>Uninstalling the extension removes its stored data from your Chrome profile.</li>
+            <li>Scheduled backups keep the number of most recent backups you choose (3, 7, 14 or 30). Backup files remain in your folder after uninstalling until you delete them yourself.</li>
+          </ul>
+        </section>
+
+        <section id="rights" aria-labelledby="rights-h">
+          <h2 id="rights-h">10. Your control and rights</h2>
+          <p>Because all extension data stays on your device, you can view, export, correct (for example, by changing a video’s completion status) and delete it yourself at any time, and you can stop recording by turning off <em>Save viewing history</em>.</p>
+          <p>Depending on where you live, data protection laws — such as the EU and UK General Data Protection Regulation — may give you rights to access, rectify, erase, restrict or object to the processing of your personal data, to data portability, and to lodge a complaint with your local data protection authority. Since the developer does not hold your extension data, these rights are exercised directly through the controls described above. For any privacy question or request, please use the contact details below.</p>
+        </section>
+
+        <section id="security" aria-labelledby="security-h">
+          <h2 id="security-h">11. Security</h2>
+          <p>The extension’s pages run under a strict Content Security Policy that allows only its own packaged scripts. Imported files and page text are displayed as text, never executed. Backups are validated before they are written and checked again before they are deleted. Your data is as secure as your computer and Chrome profile, so keep your device protected and store backup files safely.</p>
+        </section>
+
+        <section id="limited-use" aria-labelledby="limited-use-h">
+          <h2 id="limited-use-h">12. Chrome Web Store Limited Use</h2>
+          <p class="statement">The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+          <p>PlayVault Pro does not use Google APIs to obtain user data. It processes viewing information from <code>www.youtube.com</code> pages locally on your device. All handling of user data follows the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" rel="noopener noreferrer external">Chrome Web Store Limited Use requirements</a>: data is used only to provide the extension’s single, user-facing purpose described in this policy; it is not transferred or sold to third parties; it is not used for advertising, creditworthiness or lending; and it is not read by any person.</p>
+        </section>
+
+        <section id="website" aria-labelledby="website-h">
+          <h2 id="website-h">13. This website</h2>
+          <p>This website is a static site hosted on GitHub Pages. It sets no cookies and contains no analytics, advertising, tracking scripts, embedded third-party content or external fonts. It loads only its own files.</p>
+          <p>GitHub, as the hosting provider, processes technical data when you visit. According to <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages" rel="noopener noreferrer external">GitHub’s documentation</a>, when a GitHub Pages site is visited, the visitor’s IP address is logged and stored for security purposes, whether or not the visitor is signed in to GitHub. This logging is performed by GitHub under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer external">GitHub General Privacy Statement</a>; the developer does not receive visitor logs. The website and the extension are separate: visiting this site does not give it access to your extension data.</p>
+        </section>
+
+        <section id="donations" aria-labelledby="donations-h">
+          <h2 id="donations-h">14. Donations and external links</h2>
+          <p>Support links open <a href="https://ko-fi.com/playvaultpro" rel="noopener noreferrer external">Ko-fi</a>, an external service. No payment script or widget is embedded in the extension or this website. If you choose to donate, Ko-fi processes the payment under its own terms and privacy policy, and the developer may see information Ko-fi shares with creators, such as a name or message you choose to provide. Donations are voluntary and do not change how the extension works or what data it processes.</p>
+        </section>
+
+        <section id="children" aria-labelledby="children-h">
+          <h2 id="children-h">15. Children</h2>
+          <p>The extension and this website do not knowingly collect personal information from anyone, including children. Extension data is stored only on the device where it is used.</p>
+        </section>
+
+        <section id="changes" aria-labelledby="changes-h">
+          <h2 id="changes-h">16. Changes to this policy</h2>
+          <p>If the extension’s data practices change, this policy will be updated before the new version is released, and the “Last updated” date at the top of this page will change. Material changes will also be noted in the extension’s release notes.</p>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-h">
+          <h2 id="contact-h">17. Contact</h2>
+          <p>For privacy questions or requests, contact the developer at:</p>
+          <p><a href="mailto:rbusila@gmail.com?subject=PlayVault%20Pro%20privacy">rbusila@gmail.com</a></p>
+          <p>Please do not send backup files or other personal data unless it is needed to answer your request.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>
+          <a class="brand" href="./"><img src="assets/img/logo-256.png" alt="" width="36" height="36"><span>PlayVault</span><span class="pro">PRO</span></a>
+          <p class="disclaimer">© 2026 PlayVault Pro. An independent project. Not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube and Chrome are trademarks of Google LLC.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="./#features">Features</a></li>
+          <li><a href="./#screenshots">Screenshots</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+          <li><a href="./#faq">FAQ</a></li>
+          <li><a href="./#support">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
