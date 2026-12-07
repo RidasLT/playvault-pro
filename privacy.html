@@ -40,7 +40,7 @@
     <div class="wrap legal-hero">
       <span class="eyebrow">Legal</span>
       <h1>Privacy Policy</h1>
-      <p class="meta">Applies to the PlayVault Pro Chrome extension, version 0.2.11, and to this website.<br>Last updated: 6 December 2026</p>
+      <p class="meta">Applies to the PlayVault Pro Chrome extension, version 0.2.12, and to this website.<br>Last updated: 7 December 2026</p>
     </div>
 
     <div class="wrap legal">
@@ -85,7 +85,7 @@
 
         <section id="who" aria-labelledby="who-h">
           <h2 id="who-h">1. Who we are</h2>
-          <p>PlayVault Pro (listed in Chrome as “YouTube PlayVault Pro”) is a free browser extension developed and maintained by an independent developer. It is not a company product and is not affiliated with, endorsed by or sponsored by YouTube or Google. In this policy, “we” and “the developer” refer to that independent developer.</p>
+          <p>PlayVault Pro (versions up to 0.2.11 were listed in Chrome as “YouTube PlayVault Pro”) is a free browser extension developed and maintained by an independent developer. It is not a company product and is not affiliated with, endorsed by or sponsored by YouTube or Google. In this policy, “we” and “the developer” refer to that independent developer.</p>
           <p>This policy explains what the extension does with data on your device and how this website is hosted. Because the extension processes data only locally and never transmits it to the developer, the developer does not hold or have access to your extension data.</p>
         </section>
 
@@ -134,7 +134,7 @@
           <p>The developer does not receive your extension data, and the extension does not transfer it to any third party. The extension contains no analytics, telemetry or advertising code and loads no remote code. The following network activity happens in your browser:</p>
           <ul>
             <li><strong>YouTube thumbnails.</strong> To display thumbnails in the library and popup, your browser requests images from <code>https://i.ytimg.com/vi/&lt;video ID&gt;/mqdefault.jpg</code>. These requests go to Google’s servers, which receive your IP address and the ID of the video whose thumbnail is shown. The extension sends them without a referrer. Google handles these requests under its own privacy policy.</li>
-            <li><strong>Links you open.</strong> Choosing Resume or opening a video loads <code>www.youtube.com</code> in a tab, and choosing the support button opens <code>ko-fi.com</code>. Those websites are governed by their own privacy policies.</li>
+            <li><strong>Links you open.</strong> Choosing Resume or opening a video loads <code>www.youtube.com</code> in a tab, choosing the support button opens <code>ko-fi.com</code>, and the “Official website” and “Privacy policy” links open this website. Those websites are governed by their own privacy policies.</li>
           </ul>
           <p>We may disclose information only if required by law — but because we do not hold your extension data, there is nothing we could disclose about your viewing history.</p>
         </section>
@@ -171,7 +171,6 @@
                 <tr><td><code>storage</code></td><td>Required</td><td>Saves settings, preferences and backup status in Chrome local storage.</td></tr>
                 <tr><td>Access to <code>https://www.youtube.com/*</code></td><td>Required (content script)</td><td>Detects playback, reads the video details listed in section 2, saves progress and shows the resume prompt. No other website is accessed.</td></tr>
                 <tr><td><code>alarms</code></td><td>Optional</td><td>Requested only when you enable scheduled backups, to start backups at the chosen time. You can revoke it in Chrome at any time; scheduled backups then stop.</td></tr>
-                <tr><td><code>downloads</code>, <code>offscreen</code></td><td>Optional — not requested</td><td>Declared for an earlier Downloads-folder backup mode that remains in the code. Version 0.2.11 never asks for these permissions and does not use them. If a future version uses them, this policy will be updated first.</td></tr>
                 <tr><td>Folder access</td><td>Granted by you per folder</td><td>Chrome’s folder picker grants read and write access to the backup folder you choose. Chrome may ask you to confirm this access again after a browser restart.</td></tr>
               </tbody>
             </table>
