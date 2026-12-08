@@ -138,6 +138,11 @@ section { padding: 88px 0; }
 .faq details[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
 .faq .answer { padding: 0 22px 20px; color: var(--muted); }
 .faq .answer p:last-child { margin: 0; }
+.faq .answer ol, .faq .answer ul { padding-left: 22px; margin: 0 0 14px; }
+.faq .answer li { margin-bottom: 6px; }
+.faq-figure { margin: 4px 0 16px; max-width: 360px; }
+.faq-figure img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
+.faq-figure figcaption { font-size: .85rem; margin-top: 8px; }
 
 /* Support */
 .support { display: grid; gap: 22px; grid-template-columns: 1fr 1fr; }

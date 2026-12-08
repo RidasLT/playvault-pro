@@ -76,7 +76,7 @@
         <div class="section-head">
           <span class="eyebrow">Features</span>
           <h2 id="features-title">Everything you need to pick up where you left off</h2>
-          <p>PlayVault Pro works quietly on <code>www.youtube.com</code> in desktop Chrome. These are the features in the current version, 0.2.12.</p>
+          <p>PlayVault Pro works quietly on <code>www.youtube.com</code> in desktop Chrome. These are the features in the current version, 0.2.13.</p>
         </div>
         <div class="grid">
           <article class="card">
@@ -118,7 +118,7 @@
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M12 13v3l2 1"/></svg></div>
             <h3>Optional scheduled ZIP backups <span class="tag">Optional</span></h3>
             <p>Turn on daily, weekly or monthly ZIP backups to your chosen folder and keep the 3, 7, 14 or 30 most recent. Chrome asks for the optional <code>alarms</code> permission only when you enable them.</p>
-            <span class="note">Scheduled backups run only while Chrome is open; a missed run starts once when Chrome is next available. Chrome may ask you to re-approve folder access after a restart. The scheduling logic is covered by automated tests; long-term runs on your own computer are not something we can verify for you, so check the backup list in Settings occasionally.</span>
+            <span class="note">Scheduled backups run only while Chrome is open; a missed run starts once when Chrome is next available. After a restart Chrome may ask you once to confirm folder access; choosing “Allow on every visit” keeps scheduled backups running (<a href="#faq-backup-permission">how</a>). The scheduling logic is covered by automated tests; long-term runs on your own computer are not something we can verify for you, so check the backup list in Settings occasionally.</span>
           </article>
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></div>
@@ -157,7 +157,7 @@
         <div class="section-head">
           <span class="eyebrow">Screenshots</span>
           <h2 id="shots-title">See PlayVault Pro in action</h2>
-          <p>Captured from version 0.2.12 in English. Select an image to open it at full size.</p>
+          <p>Captured from version 0.2.13 in English. Select an image to open it at full size.</p>
         </div>
         <div class="gallery">
           <figure class="shot wide">
@@ -203,10 +203,10 @@
           <figure class="shot">
             <a href="assets/screenshots/backups.webp">
               <div class="frame"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span></div>
-                <img src="assets/screenshots/backups.webp" width="1099" height="1000" loading="lazy" alt="Automatic local backups panel with frequency and retention selectors, the Change or Choose backup folder button, the Back up now button, the ZIP or JSON format selector and the managed backups list.">
+                <img src="assets/screenshots/backups.webp" width="1099" height="1065" loading="lazy" alt="Automatic local backups panel with frequency and retention selectors, the Change or Choose backup folder button, the Back up now button, the ZIP or JSON format selector, a collapsed guide to keeping automatic backups working after restarting Chrome, and the managed backups list.">
               </div>
             </a>
-            <figcaption><strong>Backups</strong>Choose a folder, pick ZIP or JSON, and optionally schedule ZIP backups.</figcaption>
+            <figcaption><strong>Backups</strong>Choose a folder, pick ZIP or JSON, optionally schedule ZIP backups, and open the built-in guide to keeping them running after a restart.</figcaption>
           </figure>
           <figure class="shot">
             <a href="assets/screenshots/recovery.webp">
@@ -291,7 +291,29 @@
           </details>
           <details>
             <summary>How reliable are scheduled backups?</summary>
-            <div class="answer"><p>Scheduled backups are optional. They run while Chrome is open; if Chrome was closed or your computer was asleep, one overdue backup runs when Chrome is next available. Chrome may ask you to re-approve access to your backup folder after a restart, and the status line in Settings shows when that is needed. The scheduling and rotation logic is verified by automated tests, but real-world behaviour over days and weeks depends on your browser and system, so please check the managed backup list from time to time.</p></div>
+            <div class="answer"><p>Scheduled backups are optional. They run while Chrome is open; if Chrome was closed or your computer was asleep, one overdue backup runs when Chrome is next available. After a restart Chrome may ask you once to confirm access to your backup folder; choose “Allow on every visit” to keep scheduled backups running (see <a href="#faq-backup-permission">the next question</a>). The scheduling and rotation logic is verified by automated tests, but real-world behaviour over days and weeks depends on your browser and system, so please check the managed backup list from time to time.</p></div>
+          </details>
+          <details id="faq-backup-permission">
+            <summary>How do I keep automatic backups working after restarting Chrome?</summary>
+            <div class="answer">
+              <ol>
+                <li>In PlayVault Pro, open <strong>Settings &amp; backup</strong> and select a local backup folder with <strong>Change / Choose backup folder</strong>.</li>
+                <li>Turn on <strong>Enable automatic backups</strong>.</li>
+                <li>After the first Chrome restart, click <strong>Restore folder access</strong> if PlayVault Pro asks for it. Your existing folder is reconnected; you do not need to choose it again.</li>
+                <li>In Chrome’s permission prompt, choose <strong>Allow on every visit</strong> (the middle button), not <strong>Allow this time</strong>.</li>
+              </ol>
+              <figure class="faq-figure">
+                <img src="assets/screenshots/chrome-permission-every-visit.webp" width="559" height="545" loading="lazy" alt="Chrome permission prompt titled “PlayVault Pro wants to view and edit files from the last time you visited this site”, listing the folder PlayVault Backups, with three buttons: Allow this time, Allow on every visit (outlined in red) and Don't allow.">
+                <figcaption>Screenshot of Chrome’s own permission prompt (Chrome in English). Chrome shows the buttons in your browser’s language. If your Chrome uses another language, choose the middle of the three buttons.</figcaption>
+              </figure>
+              <ul>
+                <li><strong>Allow this time:</strong> Chrome may ask for permission again after every restart, and automatic backups pause until you confirm.</li>
+                <li><strong>Allow on every visit:</strong> scheduled backups continue across browser restarts for as long as the permission remains granted.</li>
+                <li>Chrome must be running for scheduled backups to run. A backup missed while Chrome was closed runs once when Chrome starts again.</li>
+                <li>If folder access is unavailable, automatic backups are paused until access is restored. Nothing is saved to your Downloads folder instead. Settings shows the same steps whenever Chrome needs you to confirm access.</li>
+              </ul>
+              <p>This applies to PlayVault Pro 0.2.13 and later.</p>
+            </div>
           </details>
           <details>
             <summary>What happens in incognito windows?</summary>
